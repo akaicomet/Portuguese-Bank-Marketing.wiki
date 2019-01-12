@@ -26,4 +26,6 @@ RFEC is a python feature engineering variable selection package where Recursive 
 `'QuantileTransformer':QuantileTransformer()`
 `}`
   
+## Screen Shot:
 
+![](https://github.com/akaicomet/Portuguese-Bank-Marketing/blob/master/img/img1.png)

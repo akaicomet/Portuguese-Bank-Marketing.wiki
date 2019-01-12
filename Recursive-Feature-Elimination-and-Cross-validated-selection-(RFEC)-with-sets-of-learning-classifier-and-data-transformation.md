@@ -1,0 +1,29 @@
+# Recursive Feature Elimination and Cross-validated selection (RFEC) with sets of learning classifier and data transformation.
+
+RFEC is a python feature engineering variable selection package where Recursive Feature Elimination (RFE) algorithm is performed with cross validation to justify selection. Starting with full set of variables, eliminate a variable one by one to check accuracy score. feature_importance_RFECV is a wrapper function using Python RFEC to pass predefined learning classifier or your supervised algorithm and set of built-in data transformation scaling or yours and to generate accuracy scoring and support counts of variable selection. The very last chart is grand total of support counts of variable selection.
+
+## Default Classifier Set:
+## ML ier Algorithms used for RFECV variable selection:
+`feature_importance_models = [`
+`['AdaBoost',AdaBoostClassifier(random_state=0)],`
+`['ExtraTrees',ExtraTreesClassifier(random_state=0)],`
+`['GradientBoosting',GradientBoostingClassifier(random_state=0)],`
+`['RandomForest',RandomForestClassifier(random_state=0)],`
+`['DecisionTree',DecisionTreeClassifier(random_state=0)],`
+`['LogisticRegression',LogisticRegression(random_state=0)]`
+
+`]`
+
+## Default Data Transformation Scaling:
+### Scaling Algorithms: 
+`scalers = {`
+`'KernelCenterer': KernelCenterer(),`
+`'MinMaxScaler': MinMaxScaler(),`
+`'Normalizer': Normalizer(),`
+`'RobustScaler': RobustScaler(),`
+`'StandardScaler': StandardScaler(),`
+`'PowerTransformer':PowerTransformer(),`
+`'QuantileTransformer':QuantileTransformer()`
+`}`
+  
+

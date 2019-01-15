@@ -1,6 +1,6 @@
 # Auto Machine Learning Engineering Module
 
-Package includes HyperOpt Hyper-Parameter, sklearn.ensemble algorithm and cross validation accuracy score. This package is also designed to concurrently use parallel processing, data transformation and redimensioning data to test variety of data and algorithm with processing time control.  
+Package includes HyperOpt Hyper-Parameter, sklearn.ensemble algorithm and cross validation accuracy score. This package is also designed to concurrently use parallel processing, data transformation and redimensioning data to test variety of data and algorithm with processing time control. Hyperopt is reported as practically best search comaring to grid search in term of performance.  [Bergstra 2015] "Hyperopt-Sklearn is one of the best-scoring methods...is competitive with similar approaches from the literature.. "
 
 ## HyperOPt based parameter setting
 Cross Validation Accuracy Score is presented to see gap between training data and test data. 
@@ -30,3 +30,6 @@ There is a case that computing time is extremely long especially in large data w
 `p.terminate()`<br/>
 
 p.join(180) defines 180 second. After 180 second, the 'classifier' algorithm is forced to terminate.
+
+## Reference:
+Bergstra, James. et. Jul 2015 “Hyperopt: a Python library for model selection and hyperparameter optimization”. Retrieved from http://iopscience.iop.org/article/10.1088/1749-4699/8/1/014008

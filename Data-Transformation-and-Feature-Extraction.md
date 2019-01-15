@@ -21,15 +21,24 @@ Complexity of hypothesis does not increase.”
 
 ## Default Data Transformation Scaling:
 ### Scaling Algorithms: 
-`scalers = {`
-`'KernelCenterer': KernelCenterer(),`
-`'MinMaxScaler': MinMaxScaler(),`
-`'Normalizer': Normalizer(),`
-`'RobustScaler': RobustScaler(),`
-`'StandardScaler': StandardScaler(),`
-`'PowerTransformer':PowerTransformer(),`
-`'QuantileTransformer':QuantileTransformer()`
-`}`
+`scalers = {`</br>
+
+`'KernelCenterer': KernelCenterer(),`</br>
+
+`'MinMaxScaler': MinMaxScaler(),`</br>
+
+`'Normalizer': Normalizer(),`</br>
+
+`'RobustScaler': RobustScaler(),`</br>
+
+`'StandardScaler': StandardScaler(),`</br>
+
+`'PowerTransformer':PowerTransformer(),`</br>
+
+`'QuantileTransformer':QuantileTransformer()`</br>
+
+`}`</br>
+
   
 
 ## Reference:

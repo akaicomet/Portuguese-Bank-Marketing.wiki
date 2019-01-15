@@ -3,7 +3,7 @@
 RFEC is a python feature engineering variable selection package where Recursive Feature Elimination (RFE) algorithm is performed with cross validation to justify selection. Starting with full set of variables, eliminate a variable one by one to check accuracy score. feature_importance_RFECV is a wrapper function using Python RFEC to pass predefined learning classifier or your supervised algorithm and set of built-in data transformation scaling or yours and to generate accuracy scoring and support counts of variable selection. The very last chart is grand total of support counts of variable selection.
 
 ## Default Classifier Set:
-## ML ier Algorithms used for RFECV variable selection:
+## ML Algorithms used for RFECV variable selection:
 `feature_importance_models = [`</br>
 
 `['AdaBoost',AdaBoostClassifier(random_state=0)],`</br>
